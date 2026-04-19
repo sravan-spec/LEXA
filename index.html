@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chatbot | Future of Conversation</title>
+    <meta name="description" content="Experience the next generation of AI conversation with our premium chatbot.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <button class="new-chat-btn" id="new-chat-btn">
+                    <i class="fa-solid fa-plus"></i> New Chat
+                </button>
+            </div>
+            <div class="chat-history" id="chat-history">
+                <!-- History items will be injected here -->
+                <div class="history-group">Yesterday</div>
+                <div class="history-item active">
+                    <i class="fa-regular fa-message"></i>
+                    <span>Project Brainstorming</span>
+                </div>
+            </div>
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="user-avatar">S</div>
+                    <span class="user-name">Srava</span>
+                </div>
+                <button class="settings-btn"><i class="fa-solid fa-gear"></i></button>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-area">
+            <header class="chat-header">
+                <button class="menu-toggle" id="menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <div class="model-selector">
+                    <select id="model-select">
+                        <option value="llama3.2">Llama 3.2 (Text Only)</option>
+                        <option value="moondream">Moondream (Vision)</option>
+                    </select>
+                </div>
+                <div class="header-actions">
+                    <button class="action-btn"><i class="fa-solid fa-share-nodes"></i></button>
+                </div>
+            </header>
+
+            <div class="messages-container" id="messages-container">
+                <!-- Welcome Message -->
+                <div class="welcome-screen" id="welcome-screen">
+                    <div class="ai-logo">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h1>How can I help you today?</h1>
+                    <div class="suggestion-grid">
+                        <div class="suggestion-card" data-prompt="Design a 3-day trip to Tokyo">
+                            <i class="fa-solid fa-plane"></i>
+                            <p>Plan a 3-day trip to Tokyo</p>
+                        </div>
+                        <div class="suggestion-card" data-prompt="Explain quantum physics to a 5-year old">
+                            <i class="fa-solid fa-atom"></i>
+                            <p>Explain quantum physics simply</p>
+                        </div>
+                        <div class="suggestion-card" data-prompt="Write a Python script to scrape a website">
+                            <i class="fa-solid fa-code"></i>
+                            <p>Write a script to scrape data</p>
+                        </div>
+                        <div class="suggestion-card" data-prompt="What are the best plants for a dark apartment?">
+                            <i class="fa-solid fa-leaf"></i>
+                            <p>Best indoor plants for low light</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="input-area">
+                <div class="input-container">
+                    <div class="input-wrapper">
+                        <div id="image-preview-container" class="hidden">
+                            <div class="preview-wrapper">
+                                <img id="image-preview" src="" alt="Preview">
+                                <button id="remove-image-btn"><i class="fa-solid fa-xmark"></i></button>
+                            </div>
+                        </div>
+                        <textarea id="user-input" placeholder="Message Lexa..." rows="1"></textarea>
+                        <div class="input-actions">
+                            <input type="file" id="image-upload" accept="image/*" class="hidden">
+                            <button class="upload-btn" id="gallery-btn" title="Upload Image"><i class="fa-solid fa-image"></i></button>
+                            <button class="mic-btn" id="mic-btn" title="Voice Input"><i class="fa-solid fa-microphone"></i></button>
+                            <button class="send-btn" id="send-btn" disabled>
+                                <i class="fa-solid fa-arrow-up"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <p class="disclaimer">Lexa can make mistakes. Check important info.</p>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
